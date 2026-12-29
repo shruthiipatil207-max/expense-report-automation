@@ -1,0 +1,36 @@
+EXPENSE REPORT
+==============
+Input file: sample_expenses.csv
+Rows read: 48
+Rows skipped: 3
+Valid expense rows: 45
+
+MONTHLY TOTALS
+--------------
+2026-01: ₹5,861.00
+2026-02: ₹6,023.00
+2026-03: ₹6,118.00
+
+SPENDING BY CATEGORY
+---------------------
+Shopping: ₹5,220.00
+Food: ₹4,205.00
+Bills: ₹3,894.00
+Entertainment: ₹2,368.00
+Health: ₹1,370.00
+Transport: ₹945.00
+
+TOP 3 EXPENSES EACH MONTH
+-------------------------
+2026-01:
+  2026-01-15 | Shopping | ₹1,200.00 | Shoes
+  2026-01-07 | Bills | ₹899.00 | Internet bill
+  2026-01-04 | Shopping | ₹650.00 | Notebook and stationery
+2026-02:
+  2026-02-15 | Shopping | ₹950.00 | Clothes
+  2026-02-06 | Bills | ₹899.00 | Internet bill
+  2026-02-04 | Shopping | ₹780.00 | Backpack
+2026-03:
+  2026-03-15 | Shopping | ₹1,100.00 | Jacket
+  2026-03-06 | Bills | ₹899.00 | Internet bill
+  2026-03-04 | Shopping | ₹540.00 | Books

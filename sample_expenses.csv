@@ -1,0 +1,49 @@
+date,category,amount,note
+2026-01-02,Food,180,Breakfast
+2026-01-03,Transport,75,Bus fare
+2026-01-04,Shopping,650,Notebook and stationery
+2026-01-05,Food,240,Lunch
+2026-01-07,Bills,899,Internet bill
+2026-01-08,Entertainment,299,Movie ticket
+2026-01-10,Transport,120,Cab fare
+2026-01-11,Food,320,Dinner
+2026-01-13,Health,450,Pharmacy
+2026-01-15,Shopping,1200,Shoes
+2026-01-17,Food,160,Snacks
+2026-01-19,Transport,90,Metro
+2026-01-20,Bills,399,Phone recharge
+2026-01-22,Entertainment,499,Concert stream
+2026-01-25,Food,280,Groceries
+2026-02-01,Food,210,Breakfast
+2026-02-02,Transport,85,Bus fare
+2026-02-04,Shopping,780,Backpack
+2026-02-05,Food,350,Lunch
+2026-02-06,Bills,899,Internet bill
+2026-02-08,Entertainment,350,Game purchase
+2026-02-10,Transport,140,Cab fare
+2026-02-11,Food,410,Dinner
+2026-02-13,Health,600,Clinic visit
+2026-02-15,Shopping,950,Clothes
+2026-02-17,Food,190,Snacks
+2026-02-19,Transport,100,Metro
+2026-02-20,Bills,399,Phone recharge
+2026-02-22,Entertainment,250,Museum
+2026-02-25,Food,310,Groceries
+2026-03-01,Food,230,Breakfast
+2026-03-02,Transport,80,Bus fare
+2026-03-04,Shopping,540,Books
+2026-03-05,Food,390,Lunch
+2026-03-06,Bills,899,Internet bill
+2026-03-08,Entertainment,450,Bowling
+2026-03-10,Transport,160,Cab fare
+2026-03-11,Food,420,Dinner
+2026-03-13,Health,320,First aid supplies
+2026-03-15,Shopping,1100,Jacket
+2026-03-17,Food,175,Snacks
+2026-03-19,Transport,95,Metro
+2026-03-20,Bills,399,Phone recharge
+2026-03-22,Entertainment,520,Event ticket
+2026-03-25,Food,340,Groceries
+2026-03-26,Food,,Missing amount - should be skipped
+2026-03-27,Shopping,-150,Negative amount - should be skipped
+2026-03-28,Transport,,Blank amount - should be skipped
